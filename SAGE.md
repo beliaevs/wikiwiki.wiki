@@ -6,4 +6,6 @@ Info on *Sage* CAS
 - [Thematic tutorials](https://doc.sagemath.org/html/en/thematic_tutorials/index.html)
 - [PREP Tutorial](https://doc.sagemath.org/html/en/prep/index.html)
 - [SAGE constructions](https://doc.sagemath.org/html/en/constructions/index.html)
+- [Reference Manual](https://doc.sagemath.org/html/en/reference/index.html)
+
 
