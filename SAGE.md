@@ -1,5 +1,5 @@
 # SAGE reference #
-Info on **Sage** CAS
+Info on [**Sage**](https://www.sagemath.org) CAS
 
 - [Tour of Sage](https://doc.sagemath.org/html/en/a_tour_of_sage/index.html)
 - [Tutorial](https://doc.sagemath.org/html/en/tutorial/index.html)
